@@ -3,7 +3,7 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
   name: "Abhinav R Bharadwaj",
-  initials: "DV",
+  initials: "AB",
   url: "https://dillion.io",
   location: "Banglore, India",
   description:
@@ -77,14 +77,38 @@ export const DATA = {
 
   work: [
     {
+      company: "Open Source Contributor GitHub",
+      href: "https://github.com/abhinavrbharadwaj7",
+      badges: [],
+      location: "Remote",
+      title: "Self-employed",
+      logoUrl: "/OIP.webp", // Changed from github-logo.png to OIP.webp
+      start: "Jun 2024",
+      end: "Present",
+      description:
+        "Contributing to open source projects on GitHub, developing and maintaining repositories, collaborating with the developer community, and sharing knowledge through code contributions and documentation.",
+    },
+    {
+      company: "Acquis Compliance",
+      href: "https://www.acquiscompliance.com/",
+      badges: [],
+      location: "Bengaluru",
+      title: "Software Engineer",
+      logoUrl: "/Acquis_V1.png",
+      start: "AUG 2025",
+      end: "present",
+      description:
+        "Involved in end-to-end software development, from designing intuitive user interfaces to implementing robust backend systems, while collaborating with teams to deliver high-quality, scalable applications",
+    },
+    {
       company: "Acquis Compliance",
       href: "https://www.acquiscompliance.com/",
       badges: [],
       location: "Remote",
       title: "Full-stack developer intern",
-      logoUrl: "/acquis_compliance_logo.jpeg",
+      logoUrl: "/Acquis_V1.png",
       start: "Oct 2024",
-      end: "present",
+      end: "AUG 2025",
       description:
         "Engaged in front-end and back-end development tasks, ensuring responsive and user-friendly designs and Collaborate with cross-functional teams to contribute to project planning and implementation",
     },
