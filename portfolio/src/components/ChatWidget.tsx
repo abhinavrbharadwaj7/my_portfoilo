@@ -66,24 +66,24 @@ export default function ChatWidget() {
 
   return (
     <>
-      {/* Chat Button */}
+      {/* Chat Button - Mobile Responsive */}
       <motion.button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-4 right-4 z-50 bg-primary text-primary-foreground rounded-full p-4 shadow-lg hover:scale-110 transition-transform"
+        className="fixed bottom-4 right-4 z-50 bg-primary text-primary-foreground rounded-full p-3 sm:p-4 shadow-lg hover:scale-110 transition-transform"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
       >
-        <MessageCircle className="w-6 h-6" />
+        <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6" />
       </motion.button>
 
-      {/* Chat Window - Enhanced Glassmorphism with Apple Intelligence Border */}
+      {/* Chat Window - Mobile Responsive with Apple Intelligence Border */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
             initial={{ opacity: 0, y: 20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
-            className="fixed bottom-20 right-4 z-50 w-96 h-[500px] flex flex-col group"
+            className="fixed inset-4 sm:bottom-20 sm:right-4 sm:left-auto sm:top-auto z-50 sm:w-96 sm:h-[500px] flex flex-col group"
           >
             {/* Animated Rainbow Border - Apple Intelligence Style */}
             <div className="absolute inset-0 rounded-2xl overflow-hidden">
@@ -120,14 +120,14 @@ export default function ChatWidget() {
             >
               {/* Header - Glass Effect */}
               <div 
-                className="flex items-center justify-between p-4"
+                className="flex items-center justify-between p-3 sm:p-4"
                 style={{
                   borderBottom: "1px solid rgba(255, 255, 255, 0.18)",
                 }}
               >
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-                  <h3 className="font-semibold text-foreground">AI Assistant</h3>
+                  <h3 className="font-semibold text-foreground text-sm sm:text-base">AI Assistant</h3>
                 </div>
                 <button
                   onClick={() => setIsOpen(false)}
@@ -138,9 +138,9 @@ export default function ChatWidget() {
               </div>
 
               {/* Messages - Scrollable Glass Container */}
-              <div className="flex-1 overflow-y-auto p-4 space-y-4">
+              <div className="flex-1 overflow-y-auto p-3 sm:p-4 space-y-3 sm:space-y-4">
                 {messages.length === 0 && (
-                  <div className="text-center text-muted-foreground text-sm mt-8">
+                  <div className="text-center text-muted-foreground text-xs sm:text-sm mt-8 px-4">
                     👋 Hi! Ask me anything about Abhinav&apos;s background,
                     skills, or projects.
                   </div>
@@ -153,7 +153,7 @@ export default function ChatWidget() {
                       }`}
                     >
                       <div
-                        className={`max-w-[80%] rounded-lg p-3 ${
+                        className={`max-w-[85%] sm:max-w-[80%] rounded-lg p-2.5 sm:p-3 ${
                           message.role === "user"
                             ? "bg-primary text-primary-foreground"
                             : ""
@@ -169,7 +169,7 @@ export default function ChatWidget() {
                             : {}
                         }
                       >
-                        <p className="text-sm whitespace-pre-wrap">
+                        <p className="text-xs sm:text-sm whitespace-pre-wrap">
                           {message.content}
                         </p>
                       </div>
@@ -185,7 +185,7 @@ export default function ChatWidget() {
                       >
                         <button
                           onClick={handleContactClick}
-                          className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-all hover:scale-105"
+                          className="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all hover:scale-105"
                           style={{
                             background: "linear-gradient(135deg, rgba(0, 119, 181, 0.8), rgba(0, 102, 204, 0.8))",
                             backdropFilter: "blur(10px)",
@@ -195,7 +195,7 @@ export default function ChatWidget() {
                             boxShadow: "0 4px 15px 0 rgba(0, 119, 181, 0.4)",
                           }}
                         >
-                          <Linkedin className="w-4 h-4" />
+                          <Linkedin className="w-3 h-3 sm:w-4 sm:h-4" />
                           <span>Contact Me on LinkedIn</span>
                         </button>
                       </motion.div>
@@ -205,7 +205,7 @@ export default function ChatWidget() {
                 {isLoading && (
                   <div className="flex justify-start">
                     <div 
-                      className="rounded-lg p-3"
+                      className="rounded-lg p-2.5 sm:p-3"
                       style={{
                         background: "rgba(255, 255, 255, 0.1)",
                         backdropFilter: "blur(10px)",
@@ -226,7 +226,7 @@ export default function ChatWidget() {
               {/* Input - Glass Effect */}
               <form 
                 onSubmit={handleSubmit} 
-                className="p-4"
+                className="p-3 sm:p-4"
                 style={{
                   borderTop: "1px solid rgba(255, 255, 255, 0.18)",
                 }}
@@ -237,7 +237,7 @@ export default function ChatWidget() {
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     placeholder="Ask something..."
-                    className="flex-1 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground placeholder:text-muted-foreground"
+                    className="flex-1 rounded-lg px-3 sm:px-4 py-2 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 text-foreground placeholder:text-muted-foreground"
                     style={{
                       background: "rgba(255, 255, 255, 0.1)",
                       backdropFilter: "blur(10px)",
@@ -251,7 +251,7 @@ export default function ChatWidget() {
                     disabled={isLoading || !input.trim()}
                     className="bg-primary text-primary-foreground rounded-lg p-2 hover:opacity-90 transition-opacity disabled:opacity-50"
                   >
-                    <Send className="w-5 h-5" />
+                    <Send className="w-4 h-4 sm:w-5 sm:h-5" />
                   </button>
                 </div>
               </form>
