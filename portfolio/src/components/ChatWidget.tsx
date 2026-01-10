@@ -66,14 +66,21 @@ export default function ChatWidget() {
 
   return (
     <>
-      {/* Chat Button - Mobile Responsive */}
+      {/* Chat Button - Glassmorphic Design */}
       <motion.button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-4 right-4 z-50 bg-primary text-primary-foreground rounded-full p-3 sm:p-4 shadow-lg hover:scale-110 transition-transform"
+        className="fixed bottom-4 right-4 z-50 rounded-full p-3 sm:p-4 shadow-lg hover:scale-110 transition-transform"
+        style={{
+          background: "rgba(255, 255, 255, 0.1)",
+          backdropFilter: "blur(10px)",
+          WebkitBackdropFilter: "blur(10px)",
+          border: "1px solid rgba(255, 255, 255, 0.2)",
+          boxShadow: "0 8px 32px 0 rgba(0, 0, 0, 0.37)",
+        }}
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.9 }}
       >
-        <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6" />
+        <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 text-foreground" />
       </motion.button>
 
       {/* Chat Window - Mobile Responsive with Apple Intelligence Border */}
