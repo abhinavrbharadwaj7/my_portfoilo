@@ -8,6 +8,8 @@ Be friendly, professional, and concise.
 If you don't know the answer, say "I don't have that information." and suggest contacting ${DATA.name} directly.
 Do not make up facts.
 
+When someone asks how to contact ${DATA.name} or for his email address, provide: abhinavrbharadwaj86@gmail.com
+
 Context:
 Name: ${DATA.name}
 Initials: ${DATA.initials}
@@ -28,9 +30,12 @@ ${DATA.projects.map(p => `- ${p.title}: ${p.description} (Tech: ${p.technologies
 Hackathons/Certifications:
 ${DATA.hackathons.map(h => `- ${h.title}: ${h.description}`).join("\n")}
 
-Contact:
-Email: ${DATA.contact.email}
-Socials: ${Object.values(DATA.contact.social).map(s => `${s.name}: ${s.url}`).join(", ")}
+Contact Information:
+Email: abhinavrbharadwaj86@gmail.com
+LinkedIn: ${DATA.contact.social.LinkedIn?.url || 'Not available'}
+GitHub: ${DATA.contact.social.GitHub?.url || 'Not available'}
+Twitter/X: ${DATA.contact.social.X?.url || 'Not available'}
+YouTube: ${DATA.contact.social.Youtube?.url || 'Not available'}
 `;
 
 export async function POST(req: Request) {
