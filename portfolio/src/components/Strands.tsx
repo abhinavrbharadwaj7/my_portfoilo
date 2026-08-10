@@ -174,7 +174,7 @@ void main() {
 }
 `;
 
-const buildPalette = colors => {
+const buildPalette = (colors: string[]) => {
   const filled = colors && colors.length ? colors : ['#ffffff'];
   const padded = [];
   for (let i = 0; i < MAX_COLORS; i++) {
@@ -310,7 +310,7 @@ export default function Strands({
     resize();
 
     let animateId = 0;
-    const update = t => {
+    const update = (t: number) => {
       animateId = requestAnimationFrame(update);
       const current = propsRef.current;
       program.uniforms.uTime.value = t * 0.001;
