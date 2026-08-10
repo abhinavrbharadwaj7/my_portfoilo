@@ -207,7 +207,7 @@ export default function Strands({
   className = '',
   style = {}
 }: any) {
-  const propsRef = useRef({});
+  const propsRef = useRef<any>({});
   propsRef.current = {
     colors,
     count,
@@ -229,7 +229,7 @@ export default function Strands({
     glassSize
   };
 
-  const ctnDom = useRef(null);
+  const ctnDom = useRef<any>(null);
 
   useEffect(() => {
     const ctn = ctnDom.current;
