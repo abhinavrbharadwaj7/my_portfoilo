@@ -89,7 +89,7 @@ export const DATA = {
         "Contributing to open source projects on GitHub, developing and maintaining repositories, collaborating with the developer community, and sharing knowledge through code contributions and documentation.",
     },
     {
-      company: "Acquis Compliance",
+      company: "Regilient AI",
       href: "https://www.acquiscompliance.com/",
       badges: [],
       location: "Bengaluru",
@@ -101,7 +101,7 @@ export const DATA = {
         "Involved in end-to-end software development, from designing intuitive user interfaces to implementing robust backend systems, while collaborating with teams to deliver high-quality, scalable applications",
     },
     {
-      company: "Acquis Compliance",
+      company: "Regilient AI",
       href: "https://www.acquiscompliance.com/",
       badges: [],
       location: "Remote",

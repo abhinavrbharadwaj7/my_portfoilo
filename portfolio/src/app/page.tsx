@@ -1,4 +1,5 @@
 import { HackathonCard } from "@/components/hackathon-card";
+import Strands from "@/components/Strands";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { ProjectCard } from "@/components/project-card";
@@ -64,7 +65,7 @@ Prior to this, I interned at Varcons Technologies, where I gained hands-on exper
               <ResumeCard
                 key={work.company}
                 logoUrl={
-                  work.company === "Acquis Compliance"
+                  work.company === "Regilient AI"
                     ? "/acquis_compliance_logo.jpeg"
                     : work.logoUrl
                 }
@@ -216,6 +217,28 @@ Prior to this, I interned at Varcons Technologies, where I gained hands-on exper
               </p>
             </div>
           </BlurFade>
+          
+          <div style={{ width: '100%', height: '400px', position: 'relative' }} className="mt-2 flex justify-center">
+            <Strands
+              colors={["#F97316","#7C3AED","#06B6D4"]}
+              count={3}
+              speed={0.5}
+              amplitude={1}
+              waviness={1}
+              thickness={0.7}
+              glow={2.6}
+              taper={3}
+              spread={1}
+              intensity={0.6}
+              saturation={1.5}
+              opacity={1}
+              scale={1.5}
+              glass={false}
+              refraction={1}
+              dispersion={1}
+              glassSize={1}
+            />
+          </div>
         </div>
       </section>
     </main>
