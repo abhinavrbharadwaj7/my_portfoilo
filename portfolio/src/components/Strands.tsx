@@ -205,8 +205,8 @@ export default function Strands({
   dispersion = 1,
   glassSize = 1,
   className = '',
-  style
-}) {
+  style = {}
+}: any) {
   const propsRef = useRef({});
   propsRef.current = {
     colors,
